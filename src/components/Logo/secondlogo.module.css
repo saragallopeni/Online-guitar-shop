@@ -1,0 +1,39 @@
+.logo {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  margin-left: 120px;
+  margin-top: 62px;
+  background-color: white;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+}
+
+.halfcircleleft {
+  width: 1rem;
+  height: 2rem;
+  background-color: #FF6428;
+  border-top-left-radius: 2rem;
+  border-bottom-left-radius: 2rem;
+}
+
+.halfcircleright {
+  width: 1rem;
+  height: 2rem;
+  background-color: #FF6428;
+  border-top-right-radius: 2rem;
+  border-bottom-right-radius: 2rem;
+}
+.logo:hover .halfcircleleft{
+    box-shadow: -2px 5px 5px gray;
+}
+.logo:hover .halfcircleright{
+    box-shadow: -2px 5px 5px gray;
+}
+
+

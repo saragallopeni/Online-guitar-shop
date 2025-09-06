@@ -1,0 +1,13 @@
+.specification{
+    font-size: 18px;
+    color: black;
+    width: 70vw;
+    height: auto;    
+}
+.spc{
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    margin-bottom: 5%;
+}

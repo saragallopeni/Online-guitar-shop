@@ -1,0 +1,59 @@
+.models{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90vw;
+    height: auto;
+    flex-direction: column;
+    padding: 5%;
+}
+
+p{
+    color: gray;
+}
+.modeltree{
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 25vw);
+    grid-gap: 2%;
+    row-gap: 10%;
+    grid-template-rows: repeat(2, auto);
+    justify-content: center;
+    align-items: center;
+
+
+}
+.model{
+    padding-top: 15%;
+}
+.model:hover{
+    border-bottom: 1px solid gray;
+    cursor: pointer;
+}
+.model:hover h2{
+  color: #FF6428;
+  font-weight: 500;
+}
+h2{font-weight: 400;}
+.model:hover p{
+    color: rgb(0, 187, 255);
+}
+.model:hover p{
+    text-decoration: underline;
+}
+.model img{
+ width: 20vw;
+ height: 20vh;
+}
+input{
+    padding: 8%;
+    border-radius: 10px;
+    border: 1px solid rgb(232, 229, 229);
+    color: rgb(232, 229, 229);
+    box-sizing: border-box;
+    width: 18vw;
+    height: 5vh;
+    font-size: 18px;
+    text-align: center;
+}

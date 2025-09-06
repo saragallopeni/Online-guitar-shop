@@ -1,0 +1,74 @@
+/* guitar add */
+.add{
+  display: flex;
+  grid-template-columns: repeat(2, 40vw);
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15%;
+  grid-gap: 5%;
+}
+.twocol{
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.appsstore{
+  width: 30vw;
+  height: 10vh;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+}
+.appstore{
+  width: auto;
+  height: auto;
+}
+.appstore img{
+  width: 80%;
+  height: auto;
+  border-radius: 20px;
+
+}
+.appstore:hover img{
+  box-shadow: -2px 3px 5px gray;
+
+}
+.orangeball{
+  width: 600px;
+  height: 350px;
+  border-radius: 50%;
+  background-color: #FF6428;
+}
+.orangeball{
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2,auto);
+}
+.phone{
+  background-color: white;
+  width: 220px;
+  height: 450px;
+  border-radius: 20px;
+}
+.firstphone{
+    position: absolute;
+    top: -20%;
+    left: 14%;
+    padding-top: 25px;
+}
+.firstphone:hover{
+    box-shadow: -2px 1px 5px gray;
+    cursor: pointer;
+}
+.secondphone{
+  position: absolute;
+  left: 55%;
+  top: -5%;
+   padding-top: 25px;
+}
+.secondphone:hover{
+    box-shadow: -2px 1px 5px gray;
+    cursor: pointer;
+}

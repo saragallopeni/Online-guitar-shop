@@ -1,0 +1,32 @@
+.music{
+    display: flex;
+    width: 100vw;
+    height: 50vh;
+    grid-template-columns: repeat(2, 20vw);
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15%;
+    grid-gap: 20%;
+    padding-top: 5%;
+
+}
+.musician {
+    background-color: #FFEFE8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2%;
+}
+.musician img{
+    width: 20vw;
+    height: 40vh;
+          box-shadow: -2px 3px 5px gray;
+
+}
+.musician:hover{
+      box-shadow: -2px 3px 5px gray;
+}
+.musician:hover p{
+    color: rgb(1, 1, 42);
+}

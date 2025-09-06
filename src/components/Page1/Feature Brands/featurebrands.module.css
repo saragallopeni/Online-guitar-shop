@@ -1,0 +1,36 @@
+/* feature brands */
+.featurebrands {
+  width: 100vw;
+  height: 80vh;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 10%;
+}
+
+
+.brands {
+  margin-top: 2%;
+  margin-bottom: 2%;
+  display: grid;
+  width: 100vw;
+  height: auto;
+  grid-template-columns: repeat(4, 15vw); 
+  grid-template-rows: repeat(2, 15vh); 
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.brandImage img {
+  width: 15vw;
+  height: 15vh;
+}
+.brandImage:hover{
+  cursor: pointer;
+  border-bottom: 2px solid gray;
+}
+

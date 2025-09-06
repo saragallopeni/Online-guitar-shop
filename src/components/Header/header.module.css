@@ -1,0 +1,57 @@
+/* header */
+.splitheader{
+  width: 100vw;
+  height: 80vh;
+  display: grid;
+  grid-template-columns: 55vw 45vw;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.headertext{
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 30vw;
+  margin-left: 15vw;
+}
+.headertext {
+  width: 30vw;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.headertext:hover{
+  cursor: pointer;
+}
+
+.headerimage{
+  box-sizing: border-box;
+  height: 80vh;
+  position: relative;
+
+}
+.headerimage   img{
+    width: 45vw;
+    height: 80vh;
+    box-sizing: border-box;
+    border-radius: 0% 0% 20% 50%;
+  }
+
+.headerimage:hover{
+  cursor: pointer;
+  border-radius: 0% 0% 30% 60%;
+  box-shadow: -5px 10px 5px gray;
+}
+.headerimage:hover div{
+    /* border: 1px solid #FF6428; */
+      box-shadow: -2px 1px 5px gray;
+
+}
+h1:hover span{
+  font-weight: 300;
+  cursor: pointer;
+}

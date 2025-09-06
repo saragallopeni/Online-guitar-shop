@@ -1,0 +1,38 @@
+.back { 
+    width: 15vw;
+    height: 8vh;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    margin-top: 2vh;
+}
+.twoclasses{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    grid-template-columns: repeat(2, 100%);
+    font-size: 18px;
+    margin-bottom: 5%;
+}
+h3{
+    font-size: 18px;
+    font-weight: 500;
+    color: gray;
+}
+
+.twoclasses div{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid gray;
+}
+.twoclasses:hover{
+    cursor: pointer;
+}
+.twoclasses:active{
+    border-bottom: 2px solid #FF5B1C;
+    color: #FF5B1C;
+
+}

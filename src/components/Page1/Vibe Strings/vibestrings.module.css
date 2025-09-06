@@ -1,0 +1,63 @@
+/* vibe strings */
+.vibes{
+  margin-top: 15%;
+  width: 100vw;
+  height: 70vh;
+  background-color: #121212;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+
+}
+.vibes:hover h1, p, img{
+  cursor: pointer;
+}
+
+.three{
+  display: flex;
+  grid-template-columns: repeat(3, 10vw);
+  flex-direction: row;
+  grid-gap: 15vw;
+  box-sizing: border-box;
+}
+
+.three div{
+  width: 20vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.three div .img{
+  background-color: #262626;
+  width: 75px;
+  height: 75px;
+  border-radius: 20%;
+  margin-bottom: 10%;
+  
+}
+
+
+
+.three div .img img{
+  width: 50%;
+  height: 50%;
+}
+
+.three h1{
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  box-sizing: border-box;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  font-weight: 400;
+}
+.three p{
+  color: #666666;
+  font-size: 1rem;
+  padding: 5%;
+  padding-top: 0%;
+}

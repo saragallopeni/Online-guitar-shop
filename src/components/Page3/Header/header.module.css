@@ -1,0 +1,68 @@
+/* header */
+.splitheader{
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 55vw 45vw;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.headertext{
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 30vw;
+  margin-left: 15vw;
+}
+.headertext {
+  width: 30vw;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.headertext:hover{
+  cursor: pointer;
+}
+
+.headerimage{
+  box-sizing: border-box;
+  width: 40vw;
+  height: 80vh;
+  position: absolute;
+  top: 0;
+  left: 59vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(120deg, #FF8C60 20%, #FF5B1C 90% );
+  border-radius: 0% 0% 20% 50%;
+
+
+}
+.headerimage   img{
+    width: 30vw;
+    height: 30vh;
+    box-sizing: border-box;
+    background-color: transparent;
+    position: absolute;
+    rotate: -50deg;
+  }
+
+.headerimage:hover{
+  cursor: pointer;
+  border-radius: 0% 0% 30% 60%;
+  box-shadow: -5px 10px 5px gray;
+}
+.headerimage:hover div{
+    /* border: 1px solid #FF6428; */
+      box-shadow: -2px 1px 5px gray;
+
+}
+h1:hover span{
+  font-weight: 300;
+  cursor: pointer;
+}
