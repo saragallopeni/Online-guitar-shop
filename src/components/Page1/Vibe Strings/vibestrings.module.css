@@ -1,8 +1,7 @@
-/* vibe strings */
-.vibes{
+.vibes {
   margin-top: 15%;
-  width: 100vw;
-  height: 70vh;
+  width: 100%;
+  min-height: 70vh;
   background-color: #121212;
   color: white;
   display: flex;
@@ -10,54 +9,87 @@
   box-sizing: border-box;
   justify-content: center;
   align-items: center;
-
+  padding: 60px 20px;
 }
-.vibes:hover h1, p, img{
+
+.vibes:hover h1, 
+.vibes:hover p, 
+.vibes:hover img {
   cursor: pointer;
 }
 
-.three{
-  display: flex;
-  grid-template-columns: repeat(3, 10vw);
-  flex-direction: row;
-  grid-gap: 15vw;
-  box-sizing: border-box;
+.vibes h1 {
+  margin-bottom: 5%;
+  font-weight: 400;
+  font-size: 2.5rem;
+  text-align: center;
 }
 
-.three div{
-  width: 20vw;
+
+
+.three {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  justify-content: center;
+  align-items: start;
+}
+
+.three div {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background: rgba(38, 38, 38, 0.3);
 }
-.three div .img{
+
+.three div:hover {
+  background: rgba(38, 38, 38, 0.6);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.three div .img {
   background-color: #262626;
-  width: 75px;
-  height: 75px;
+  width: 80px;
+  height: 80px;
   border-radius: 20%;
-  margin-bottom: 10%;
-  
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.three div .img img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  transition: all 0.3s ease;
 }
 
-
-
-.three div .img img{
-  width: 50%;
-  height: 50%;
+.three div:hover .img img {
+  filter: brightness(0) invert(1); 
 }
 
-.three h1{
+.three h1 {
   text-transform: uppercase;
-  font-size: 1.5rem;
-  box-sizing: border-box;
-  padding-bottom: 0;
-  margin-bottom: 0;
-  font-weight: 400;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
-.three p{
-  color: #666666;
+
+.three p {
+  color: #cccccc;
   font-size: 1rem;
-  padding: 5%;
-  padding-top: 0%;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 10px;
 }
+

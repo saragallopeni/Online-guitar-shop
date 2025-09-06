@@ -37,7 +37,7 @@
 }
 .orangeball{
   width: 600px;
-  height: 350px;
+  height: 300px;
   border-radius: 50%;
   background-color: #FF6428;
 }
@@ -72,3 +72,198 @@
     box-shadow: -2px 1px 5px gray;
     cursor: pointer;
 }
+
+.phone {
+  background-color: white;
+  width: 150px;
+  height: 300px;
+  border-radius: 20px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.firstphone {
+  top: -30%;
+  left: -20%;
+}
+
+.secondphone {
+  top: -10%;
+  right: -20%;
+}
+
+.phone:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .add {
+    margin-top: 8%;
+    gap: 40px;
+  }
+
+  .twocol h1 {
+    font-size: 2.2rem;
+  }
+
+  .orangeball {
+    width: 250px;
+    height: 250px;
+  }
+
+  .phone {
+    width: 130px;
+    height: 260px;
+  }
+
+  .firstphone {
+    top: -25%;
+    left: -15%;
+  }
+
+  .secondphone {
+    top: -8%;
+    right: -15%;
+  }
+}
+
+@media (max-width: 768px) {
+  .add {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 5%;
+    padding: 40px 15px;
+  }
+
+  .twocol {
+    max-width: 100%;
+    gap: 25px;
+  }
+
+  .twocol h1 {
+    font-size: 1.8rem;
+  }
+
+  .appsstore {
+    gap: 15px;
+  }
+
+  .appstore {
+    width: 140px;
+  }
+
+  .orangeball {
+    width: 200px;
+    height: 200px;
+    margin: 40px 0;
+  }
+
+  .phone {
+    width: 100px;
+    height: 200px;
+    border-radius: 15px;
+  }
+
+  .firstphone {
+    top: -35%;
+    left: -25%;
+  }
+
+  .secondphone {
+    top: -15%;
+    right: -25%;
+  }
+}
+
+@media (max-width: 480px) {
+  .add {
+    padding: 30px 10px;
+    gap: 30px;
+  }
+
+  .twocol h1 {
+    font-size: 1.5rem;
+  }
+
+  .appsstore {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .appstore {
+    width: 120px;
+  }
+
+  .orangeball {
+    width: 150px;
+    height: 150px;
+  }
+
+  .phone {
+    width: 80px;
+    height: 160px;
+    border-radius: 12px;
+  }
+
+  .firstphone {
+    top: -40%;
+    left: -30%;
+  }
+
+  .secondphone {
+    top: -20%;
+    right: -30%;
+  }
+}
+
+@media (min-width: 1440px) {
+  .add {
+    flex-direction: row;
+    gap: 80px;
+    padding: 80px 40px;
+  }
+
+  .twocol {
+    max-width: 500px;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .twocol h1 {
+    font-size: 3rem;
+  }
+
+  .appsstore {
+    justify-content: flex-start;
+  }
+
+  .appstore {
+    width: 180px;
+  }
+
+  .orangeball {
+    width: 400px;
+    height: 400px;
+  }
+
+  .phone {
+    width: 200px;
+    height: 400px;
+  }
+
+  .firstphone {
+    top: -25%;
+    left: -15%;
+  }
+
+  .secondphone {
+    top: -5%;
+    right: -15%;
+  }
+}
+

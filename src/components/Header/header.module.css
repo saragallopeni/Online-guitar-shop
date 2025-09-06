@@ -32,6 +32,8 @@
   box-sizing: border-box;
   height: 80vh;
   position: relative;
+  margin-top: -185px;
+
 
 }
 .headerimage   img{
@@ -39,6 +41,7 @@
     height: 80vh;
     box-sizing: border-box;
     border-radius: 0% 0% 20% 50%;
+
   }
 
 .headerimage:hover{

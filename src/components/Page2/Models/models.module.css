@@ -57,3 +57,40 @@ input{
     font-size: 18px;
     text-align: center;
 }
+@media (max-width: 768px) {
+  .models input[type="search"] {
+    width: 70%;
+  }
+
+  .modeltree {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .model img {
+    max-width: 150px;
+  }
+
+  .models h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .models input[type="search"] {
+    width: 90%;
+  }
+
+  .modeltree {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .model img {
+    max-width: 100%;
+  }
+
+  .models h1 {
+    font-size: 1.3rem;
+  }
+}
